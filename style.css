@@ -13,4 +13,3 @@ button { padding: 9px 14px; border: 1px solid #999; border-radius: 5px; backgrou
 .comment-author { margin: 0; font-weight: bold; overflow-wrap: anywhere; } .comment-number { color: #666; font-size: 13px; }
 .comment-text { margin: 0 0 12px; white-space: pre-wrap; overflow-wrap: anywhere; } .delete-button { color: #a21d2b; }
 .empty-message { margin: 0; padding: 12px 0; color: #666; } .hidden { display: none; }
-@media (max-width: 520px) { body { padding: 12px; } .panel { padding: 14px; } .comment-header { align-items: flex-start; flex-direction: column; } }
